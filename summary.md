@@ -1,390 +1,484 @@
-# **Conversation analysis and feedback**
 
-Overall, this was a **very positive exploratory conversation that went beyond a casual discussion about an internal job opportunity.** The manager appears genuinely interested in bringing you into his team and is willing to advocate for your candidacy with Malcolm.
+Summarize 
 
-You have not yet secured the position, but you have established something valuable before even formally applying: credibility, managerial support and a potential discussion about upgrading the position's seniority.
+00:00
+Plan manager approves it.
 
-## **1. My assessment of the conversation**
+  Speaker 1 00:02
+The new process this year is the first the plan manager starts it. Well, it's not. Was it this year? Did it start last year? I don't know. It was one of the armor releases. So that would be in the armor reporting. No. It would be in the technology resiliency section.
 
-Qualitative assessment based on the conversation
+00:26
+Yeah.
 
-Manager's interest in your candidacy
+  Speaker 2 00:33
+Technology plan. See that little minus 11?
 
-9.5/10
+  Speaker 1 00:40
+Urban, and that's the one. Yep, when it was minus one or minus zero something? Try to get to you, but then last.
 
-Your professional credibility
+  Speaker 2 00:52
+Track of it,
 
-9.5/10
+  Speaker 1 00:52
+So your recovery strategy needs to. You need to make sure that you haven't changed. Have you changed anything lately? Nothing significantly has changed same in front, same business same processes.
 
-Relationship with the manager
+  Speaker 3 01:06
+So, then the best thing to do is just go ahead and accept it, because everything's going to change next year. You're going to have to uplift it again, but? Um.
 
-9.5/10
+  Speaker 1 01:15
+Under approvals.
 
-Technical alignment
+01:22
+Just leave it alone. Just wait, don't be a hyper clicker. No, I'm not.
 
-8.5/10
+  Speaker 4 01:30
+All right. So
 
-Alignment with individual contributor role
+  Speaker 1 01:30
+There you go a status red minus and says start. And if you click on start, you can't be the final approver. So, if you actually kick it off, you're going to end up having your manager do the final approval. And that's fine too, but it's up to you. Um, yeah, that would be okay.
 
-9/10
+01:50
+Actually, my manager is pretty into every detail, so that would be okay. Now you see how you've got that little cyber plan in there. Here. That's one of the things that you're gonna have to work on this year. That's dude. It's not due right now. But it's due this year, and so next 15 days.
 
-How effectively you presented yourself
+  Speaker 2 02:16
+27, 27. Okay,
 
-8/10
+  Speaker 1 02:18
+Yeah, this upcoming year
 
-Clarity of role and responsibilities
+  Speaker 2 02:20
+Coming year. Okay,
 
-6.5/10
+  Speaker 1 02:21
+That's um, all of the Nancy pop deployments are going to have to have a cyber plan I see, and the other thing you're gonna have to make sure of if you have any dependencies.
 
-Certainty of appropriate seniority
+  Speaker 2 02:33
+That
 
-5.5/10
+  Speaker 1 02:34
+Are Upstream or turnover inside of Matrix. You need to validate them. And make sure they're correct. What do we mean by turnover? That's the problem we're having that. We just got flagged on by audit, is the fact that people say, oh, I've got a turnover dependency because I have to turn it over to somebody else.
 
-These are subjective assessments of the conversation, not statistical hiring probabilities.
+02:59
+And that's not what that means.
 
-Your biggest obstacle does not appear to be your competence or the manager's willingness to hire you. It appears to be **organizational alignment, role seniority and approval from Malcolm.**
+03:04
+So?
 
-## **2. What the manager's statements reveal**
+  Speaker 2 03:05
+Turn it over like, hand it over to somebody for
 
-Several statements stand out as particularly significant.
+  Speaker 1 03:08
+Right. That's not what it means. Basically, turnover means somebody has to turn something, and it's a file name. It'll say the file name they have to turn it over to you for you to complete your restore. So, if you have anything in there that says turnover or start up, you need to make sure those are absolutely required for you to do a restore if there's something that you hand off to after you're already up and running.
 
-| Manager's statement                                                                | My interpretation                                                                  | Signal            |
-| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ----------------- |
-| 06:28 — “Proven yourself again and again.”                                         | He recognizes your ability to repeatedly deliver in unfamiliar domains.            | Strong positive   |
-| 07:33 — Discussion about needing Databricks expertise                              | He sees an immediate technical advantage in your experience.                       | Positive          |
-| 08:15 — “Definitely, we'll talk about your candidacy with him.”                    | He is willing to personally advocate for you with Malcolm.                         | Strong positive   |
-| 08:50 — “I'm enthusiastic about the idea.”                                         | Explicit expression of interest rather than professional courtesy alone.           | Strong positive   |
-| 08:50 — “You have such a good successful track record.”                            | Your previous working relationship is a significant advantage.                     | Strong positive   |
-| 09:08 — “Can we upgrade all of them?”                                              | He is exploring whether the available positions can accommodate greater seniority. | Encouraging       |
-| 09:39 — “Are you okay to walk away from that and to be an individual contributor?” | He is assessing whether you genuinely fit the team's operating model.              | Concern addressed |
-| 11:24 — “No need to do that now… let me talk more to Malcolm first.”               | He wants to establish viability before involving your existing management.         | Procedural        |
-| 15:46 — “Certainly by Monday… we'll be able to reconnect.”                         | He has established a concrete follow-up timeline.                                  | Positive          |
+03:33
+They should all read no dependency.
 
-The most important statement in the entire conversation was:
+  Speaker 2 03:37
+Okay, and this is where exactly in Matrix in Matrix okay. In Matrix, the new seal, okay? Under information flows. Let me go there, and then we'll take a quick look.
 
-> I'm enthusiastic about the idea… since we've worked together. You have such a good successful track record.
+03:53
+So, this is something that I would need to do by when, or is it, the next year thing?
 
-This indicates that you are not approaching him as an unknown candidate who needs to establish credibility from scratch.
+  Speaker 1 03:59
+No, this is something you need to do now, so every time now you recertify your plans, you need to take a look at it. And make sure. Then, once you've gotten it there, if you don't have any information flows. Information flows and looking for it. You keep going right over the top of it.
 
-## **3. What you did particularly well**
+04:17
+Yeah. You see how it says? Inflows. Operational dependency, no dependency. Scroll down.
 
-### **A. You established a pattern of successful reinvention**
+04:32
+Scroll scroll. Say you've got 12 pages in them. Little guys, not here, up at the top that first section. So hit next.
 
-You presented your career as a series of successful transitions rather than simply listing your previous responsibilities.
+04:43
+And there's no way to filter it. It really stinks.
 
-**Market Risk — Athena**
+  Speaker 2 04:46
+So, there's
 
-Learned Python and Athena, delivered Capital Desktop.
+  Speaker 1 04:47
+The next one, so hit next again. Check the next page, and what are we looking for? I'm sorry, I'm trying. We're
 
-**Intelligent Automation — IA Hub**
+  Speaker 3 04:53
+Looking for turnover or startup dependencies. Okay, dependencies, and they would name be named or classic.
 
-Learned Node.js and React, trained the team, conceptualized and delivered a firmwide governance platform.
+  Speaker 1 05:01
+They'd be under operational dependency over here. Okay, yeah, that's what we're looking for. All right now. We're gonna see number four still non-dependency five, plus this one.
 
-**DataCompass — Data and Metadata**
+  Speaker 2 05:18
+That's all right. Like, I said, once you do it the first time, it should be okay, going forward. But, yeah, I'm thinking, I'm hoping. Snow turnover dependency because everything is within our control. We start restart. No dependency. And, like, I said, the majority of it comes from people not understanding what that field actually means.
 
-Application ownership, Databricks, data products and independent engineering initiatives.
+05:41
+Ah, there you go. On-Prem. So, if you need them for you to be whole?
 
-**Potential next chapter — KYC / AML**
+  Speaker 1 05:52
+So, in other words, you cyber event or some event happens right, unplanned event happens, and you need to bring your app back up. You need to wait for them to give you that file before. You can complete the rest of yours.
 
-AI, financial crime prevention, data engineering and client screening automation.
+  Speaker 2 06:05
+Right, and the entitlements would be the case. Now, I'm not talking about them having data available for your app to run. I'm talking about, you need it to actually rebuild. Uh, do we need it for for them to be up for us to rebuild it ourselves? Okay, I think if I think the answer to that is no, but ah
 
-This is a compelling career narrative because the new team is itself entering unfamiliar technical and business territory.
+  Speaker 1 06:24
+So, then then? Well, what I'm letting, you know? So then you would go in there, and you'd edit that one line, and you'd change it to no dependency. Okay, even for this is primarily looking for at the build time. Do we need them to be up and running? It's, it's.
 
-You demonstrated that you are someone who can:
+06:41
+Turnover dependency means. Their teams working your team's working. You get to a point where you can't go even. You can't go forward. You can't finish your build. You need to wait on them to give you that file. Yeah. That one file that's mentioned. You need that file, or you can't continue, so you're stuck waiting.
 
-- Enter an unfamiliar business domain.
-- Independently acquire technical expertise.
-- Identify problems and conceptualize solutions.
-- Build and deliver enterprise-grade applications.
-- Educate and develop other engineers.
-- Take responsibility beyond your assigned remit.
+07:02
+Okay. Until they give you that. Now, the reason why that's important is because then all of a sudden that point in their application becomes an ad to your RTO. So you would actually have to have a line in your plan
 
-You are effectively positioning yourself as a **zero-to-one engineering leader**, which is particularly valuable for a growing team.
+  Speaker 2 07:17
+That says, I
 
-### **B. Your Databricks experience came at exactly the right moment**
+  Speaker 1 07:18
+Have a turnover dependency from data Compass. They're not going to be able to get this to me until like 3 hours or 4 hours, or if they've got
 
-The manager specifically asked whether you had worked with Databricks.
+  Speaker 2 07:27
+A, you
 
-Your explanation that you independently acquired a Databricks subscription, learned the platform and built a working data product demonstration was particularly effective.
+  Speaker 1 07:28
+Know, 12 hours. Whatever it is now, you've got to accommodate and eat that 12 hours in your plan.
 
-It demonstrated initiative, technical curiosity, independent execution and an ability to operate without waiting for organizational support.
+  Speaker 3 07:34
+I see,
 
-The manager subsequently acknowledged that several members of his team, including himself, did not have extensive Databricks experience.
+  Speaker 2 07:35
+Okay, make that. Make
 
-That is a competitive advantage for you.
+  Speaker 1 07:37
+Sure that's the whole reason why I'm saying, from now on, we have to look at these. At the same time, we look at your plan because we need to make sure if you have a turnover or startup dependency that it is noted in its own little line.
 
-### **C. You addressed the individual contributor concern immediately**
+  Speaker 2 07:58
+I believe this is so, if that's the end. If the answer to that is no, then you can talk it over with your team, and you can clear that to know, um?
 
-When he asked whether you would be comfortable walking away from people management, your response was:
+  Speaker 1 08:09
+And that just at least now you are aware. Yep, sure,
 
-> Absolutely fine.
+  Speaker 2 08:12
+I will check. And, uh, if it is, if what I'm saying is, uh, true, and holds, then there would be.
 
-You followed that by explaining that you prefer something you can own, deliver and demonstrate.
+  Speaker 1 08:19
+And you can clean it up. Modifying
 
-That was the right answer. He needed to establish whether someone who had previously managed 17 people across multiple locations would be comfortable joining a flat engineering organization.
+  Speaker 2 08:20
+This record here, right?
 
-You removed a potential objection without hesitation.
+  Speaker 1 08:21
+And remember, you've got 20, you've got Mo all deployments there. So, when you look at these, make sure you filter by the deployment that you want. Go up. See it all deployments. You pick the one you want, right? Right. Okay, okay.
 
-### **D. You showed interest in the actual business**
+  Speaker 2 08:40
+And this one is falling under okay, and the one
 
-You asked about the major initiatives from a delivery perspective rather than focusing exclusively on the job description.
+  Speaker 1 08:43
+Year the one we're after is consuming. In other words, you need to consume that data before you can rebuild. Producing means you're handing off to somebody else. Okay.
 
-You also recognized that AI would introduce new attack vectors and challenges in financial crime.
+  Speaker 2 08:55
+Correct, and this is my on-prem. What is the classification here deploying? Yeah, and then you see how it says decommissioned. That does not mean an app is decommissioned. It just means that you don't need that workflow. Okay. Yeah, all right, so that's the Matrix lesson. Now, back to the other one.
 
-His response — “You absolutely get it” — indicates that you were connecting with the strategic reasons he himself chose to join the organization.
+  Speaker 4 09:19
+I can. So, for the Matrix change, I can edit this Matrix record and then change that. Yeah, you see the dots on the right hand side where it says actions. Great exactly is.
 
-That alignment matters when a manager is building a new team.
+  Speaker 1 09:30
+So, if you were to click on those dots, you could actually make a change, but you don't
 
-## **4. Where you could have performed better**
+  Speaker 2 09:34
+Need. You can leave it with operate as long as that operational dependency says, no dependency. You're fine. But this is the one that had, but
 
-The conversation was successful, but there are several areas where you can improve before speaking with Malcolm.
+  Speaker 3 09:43
+Actually, but that's that's not sorry. We looked at these 12 pages that's producing so right? I, like I said, stick to consuming. Don't go into producing. Sorry, I'm trying to make sense of this. So, we were looking at 12 pages, right? So, this is the 12th page for the consuming.
 
-### **A. Avoid negative language about your current working environment**
+  Speaker 2 10:04
+Uh, we don't have any turnover dependency in the consuming, but in the print use. No, I don't care about. I don't care about anything. I don't care about what happens after you hand it off.
 
-At approximately 09:53, you said:
+  Speaker 1 10:15
+The other deployments are going to worry about you handing it off, because now they need to include your time in their stuff. I, I get that.
 
-> What I really despise is constant… different people with their fingers…
+  Speaker 2 10:24
+Uh, correct, because what I have to look for is above before me, who has to hand me
 
-Although the manager appeared to understand your frustration, this was probably the weakest moment in your conversation.
+  Speaker 4 10:28
+Anything correct. I understand, because those
 
-A new manager could interpret this as difficulty working with multiple stakeholders, resistance to oversight or frustration with shared ownership.
+  Speaker 1 10:30
+Have to be accommodated for in the amount of time it takes for you to restore. So, in
 
-This is particularly relevant because he immediately explained that the Houston team would need to collaborate extensively with Glasgow.
+  Speaker 2 10:36
+That case, where I would be dependent on somebody. That would be the consuming consuming
 
-A better way to express the same preference would be:
+  Speaker 1 10:42
+Because you're consuming their stuff to rebuild yours.
 
-> I thrive in environments where there is clear accountability, well-defined ownership and sufficient autonomy to execute. I'm very comfortable collaborating across teams, provided responsibilities and decision-making are clear.
+  Speaker 2 10:45
+From my perspective, these words may mean I am consuming in the mind consuming. I don't have any turnover dependency of producing. And giving it to somebody. Looks like they have some dependency marked, right? So,
 
-This communicates your preference without suggesting that collaboration is a problem.
+  Speaker 1 10:57
+So that means that that app would have to include your timing.
 
-### **B. Be careful about how you describe replacing the vendor**
+  Speaker 2 11:02
+Okay,
 
-At 15:06, you explained that you were independently developing a replacement for a vendor solution you originally brought in.
+  Speaker 1 11:03
+At to what point you hand it off to them? Yeah,
 
-Technically, this is a very strong achievement. However, phrases such as “on my authority” and emphasizing that it was not a team-funded project could raise unintended questions about governance, stakeholder alignment and organizational approval.
+  Speaker 2 11:06
+If it takes you,
 
-I would present it differently:
+  Speaker 1 11:08
+You know five hours or your estimate is five hours, then they would have to include a five hour. Um, they'd have to eat five hours in their plan, and if they're in rto4, that would really stink. Yeah, I doubt
 
-> As the application owner, I identified an opportunity to reduce vendor dependency and improve our technical capabilities. I independently initiated and developed a replacement solution that demonstrates functional parity and additional capabilities. This is a good example of how I continue to operate as a hands-on engineer despite having management responsibilities.
+  Speaker 2 11:21
+Even if this one is correct, because what would we give to them? Aha, this is their. They have marked us as, uh, exactly. They have marked you as a dependency. That's why I said at that point.
 
-This preserves the strength of your accomplishment without implying that you are acting outside organizational processes.
+  Speaker 1 11:33
+Them. They have to consider you and your timing. Thank
 
-### **C. You described achievements but did not quantify their impact**
+  Speaker 2 11:38
+You for staying with me until I understood this. That's why I don't see the three dots here. I don't have
 
-You explained what you built, but not sufficiently what the company gained from it.
+  Speaker 1 11:43
+Anything. No, we just went through audit, and this is one of the things they flagged on, which is why I'm harping on it, because now we have to look at it every single time, because that
 
-For the next conversation, prepare measurable outcomes wherever available.
+  Speaker 2 11:53
+Produced, uh, turnover dependency. I don't believe that because we, we don't give anything to entitlements that they are relying on. Now, they get to say, just like you get to pick. If there's an app out there, you'd get to pick and say, no, I need that app. Yeah. They might have marked us incorrectly.
 
-| Achievement          | Impact to highlight                                                               |
-| -------------------- | --------------------------------------------------------------------------------- |
-| IA Hub               | Firmwide adoption, number of users, governance coverage, operational efficiencies |
-| Capital Desktop      | Business adoption, longevity, processes supported                                 |
-| DataCompass          | Enterprise coverage, platforms integrated, operational scale                      |
-| Vendor replacement   | Potential cost savings, reduced vendor dependency, additional capabilities        |
-| Team leadership      | 17 reports, four locations, engineering capability development                    |
-| Databricks prototype | Time to delivery, capabilities demonstrated, subsequent adoption                  |
+12:10
+We can just tell them.
 
-You have a strong technical story. Quantifiable business outcomes would turn it into a stronger senior-level leadership story.
+12:27
+Okay, I am the AO here, right?
 
-### **D. You could have differentiated yourself from an ordinary individual contributor**
+  Speaker 1 12:29
+But if you, if you're the first approver, you can't be both. Okay, checks and balances
 
-There is an important distinction between being willing to work as an individual contributor and positioning yourself as a conventional software engineer.
+  Speaker 2 12:35
+Make my operate manager like rsre lead to start this process, and they'd
 
-You should position yourself as a **senior hands-on technical leader who does not require direct reports to create organizational impact.**
+  Speaker 1 12:41
+Have to click that button. Yeah, as soon as you click that button, you're the person okay.
 
-That means emphasizing architecture, engineering strategy, technical mentorship, cross-team influence, ownership of complex initiatives and direct implementation.
+  Speaker 2 12:48
+As soon as they click this person, I review and approve, and then the third approver can be my manager. They're going to click that button, and they're going to say. A test, too. The fact that I've considered the business? And then they have to pick the next approver. Which is a plan approver they pick the next approver and then the plan approver.
 
-You do not want your willingness to give up people management to be interpreted as willingness to accept reduced scope or seniority.
+  Speaker 1 13:10
+Gets to pick the final approver,
 
-## **5. What is happening within the new organization?**
+  Speaker 2 13:11
+But
 
-Based on the manager's description, the organization appears to be in an expansion phase.
+  Speaker 1 13:13
+It's only whatever Irma gives you it. You can't just randomly just go. Oh, I'm gonna pick so, and so
 
-**Malcolm**
+  Speaker 2 13:18
+I see, I see, I see. Okay, so Irma has this list ahead of time as a drop down. I guess it has the list based on seal. Well, pardon me based on Matrix, I hate. I actually don't like the name of that. I don't. That scene has always been been like 20 years or so.
 
-Current reporting manager for open positions
+13:36
+She has always been there ever since the Matrix. It sounds too much like they were, you know, yeah? Trying to get themselves wrapped
 
-**Manager you spoke with**
+  Speaker 1 13:44
+Up into sci-fi movies. Okay,
 
-Recently transferred · Expected to inherit the roles
+  Speaker 2 13:47
+I think the advice is let my operate lead have start this approval process. And then, uh, they try to pick me, and I do the plan approval. No, you're. If you're the AO, you do the last one. They have to pick the next approver. And the next approvaler advisable would be who, what's the best person go into details?
 
-**SRE position**
+14:08
+Details. So here, whereas the details.
 
-Open · VP / L4
+14:18
+Left, first time. Okay, you could set first time all right down a little and right, and you'll see contacts. No, not there. Go up.
 
-**Software engineering**
+  Speaker 1 14:31
+Contacts. What's up? Dab okay. Your plant approvers are on the right.
 
-Open · VP / L4
+  Speaker 3 14:39
+Uh, contacts are right here. Okay.
 
-**Potential seniority upgrade**
+  Speaker 2 14:44
+Okay.
 
-Subject to Malcolm's approval and organizational constraints
+14:47
+But it could be anyone attached. Like, you want to go ahead and. And get. And get your CTO to sign off. Yeah, you can. You can assign it to a CTO. Okay, so this is the planet managers, right? So I would. I would ask Pooja to start this. And have.
 
-The manager officially transferred into the organization only two days before your conversation. This explains why he was uncertain about headcount, role upgrades and internal organizational politics.
+15:09
+Bim, approve it. One of these two approve it and then third, and then they,
 
-It also presents an opportunity: you are approaching him while the team is still being shaped, rather than after its structure and responsibilities have become rigid.
+  Speaker 1 15:13
+Then they send it to you for final approval, and the final approval is through smart approval, so you don't even have to go in Irma awesome. And
 
-### **Strategic initiatives discussed**
+  Speaker 2 15:20
+As soon as they finish
 
-| Initiative                                  | Timeline              | Opportunity for you                             |
-| ------------------------------------------- | --------------------- | ----------------------------------------------- |
-| KYC data quality library integration (DQCS) | December 2026         | Data quality and platform integration           |
-| Houston–Glasgow collaboration               | Immediate             | Distributed engineering and technical ownership |
-| Client screening automation                 | Kickoff underway      | Enterprise application development              |
-| Data deduplication                          | Upcoming              | Data engineering and entity resolution          |
-| AI-enabled KYC and AML                      | Strategic growth area | AI engineering and automation                   |
-| Databricks adoption                         | Ongoing               | Data architecture and platform engineering      |
-| Regulatory compliance, including 6AMLD      | Ongoing               | Governance and control-oriented engineering     |
+  Speaker 1 15:21
+That as soon as they finish it. It'll reset to 365 days and then overnight. It should clear, but if you have a farm break because you haven't done it. The farm break takes a week to clear, hence the reason why I'm harping about it now,
 
-The organization has several characteristics worth pursuing: funding, regulatory importance, new engineering initiatives, AI adoption and proximity to core customer data.
+  Speaker 2 15:40
+Because just
 
-However, the specific responsibilities of the available positions are still unclear.
+  Speaker 1 15:41
+Cuz you just because everybody approves it, and it resets to 365 if you have a farm break that's out there for it. It needs its own week to clear.
 
-## **6. Which position would be better for you?**
+  Speaker 2 15:51
+Can we just double check? Yeah, since we are already here. Do I have a thumb break for it? Does it look nice? Associated jira findings. What would I search for Arma? Flow may be flow.
 
-**SRE role**
+16:13
+Recertified this one. Okay, how many? Yeah, as Harmony is still relevant. Mmm, yeah.
 
-# **7.5/10**
+  Speaker 1 16:25
+Harmony is going to be the new PTO PTX process very relevant, actually, because our process is being eaten by it.
 
-Potential career alignment
+  Speaker 2 16:35
+Okay, sounds good man. All right, I think I have a plan. I have the plan from you now. Puja, then one of these two guys and then I do it. And if any changes are needed to be done, the Puja and your these guys need to figure that out as soon
 
-Platform engineering
+  Speaker 1 16:50
+As you do it. You can go back in and that little red box won't be there anymore. It'll reset to a number that's. And green. And then, like I said, as long as you give yourself a week before Christmas or pardon me a week before the end of the year.
 
-Production reliability
+17:03
+It'll have enough time if there's any type of digestive reporting. It'll clear in a week, which is why it's so important to get it done this week because, after this week. Yeah, I might not have time to clear. I will do this right repair today.
 
-Observability and resilience
+  Speaker 2 17:22
+I can coordinate with all three of between all three of us and try to get this approvals done through the day. Is it possible within a day or has something. Oh gosh, it's possible within 10 minutes. All right, all right, cool. I will do that. Take care. Thank you very much.
 
-Operational automation
+17:38
+Thank you so much. All right, bye.
 
-Potential on-call responsibilities
 
-**Software engineering role**
+================
 
-# **9/10**
+Technology Resiliency – Plan Recertification & Dependency Validation
+1. Executive summary
+The discussion focused on the annual Technology Resiliency Plan recertification in IRMA, the revised approval workflow, Matrix operational dependency validation following recent audit findings, and upcoming cybersecurity planning requirements for 2027.
 
-Potential career alignment
+The immediate priority is to complete the recertification today, December 14, 2026, or within this week, allowing sufficient time for any associated compliance findings to clear before year-end.
+2. Key discussion points
+Area	Discussion / Outcome
+Technology Resiliency Plan	Currently showing an overdue red status of -11 days.
+Recovery Strategy	No significant changes to infrastructure, business or processes. Existing recovery strategy can be retained, subject to validation.
+Approval Process	Revised approval workflow requires separation between the initiator and final approver.
+Matrix Dependencies	Mandatory validation of operational dependencies during every plan recertification, following recent audit findings.
+Cyber Recovery Plan	Additional cyber planning requirement for applicable deployments in 2027.
+Compliance Clearance	Recertification resets the counter to 365 days. Associated compliance breaks may take an additional week to clear.
+Harmony	Expected to become the new PTO/PTX process, absorbing the existing process.
+3. IRMA – Recertification approval workflow
+The agreed approach is to have Pooja initiate the recertification, an eligible plan approver perform the intermediate approval, and the Application Owner (AO) provide final approval.
+Step 1 · Plan ManagerPooja
+Initiate recertification and attest to business considerations
 
-Solution architecture
+Step 2 · Plan ApproverEligible designated approver
+Review and approve the recovery plan
 
-AI-enabled applications
+Step 3 · Final ApproverApplication Owner (You)
+Final approval through Smart Approval
 
-Data engineering
+365 days
+Recertification counter reset
+Reporting clearance expected overnight; associated compliance breaks may take a week.
 
-New product development
+Important approval rules:
+- The person initiating the recertification cannot be the final approver.
+- Approvers must be selected from the eligible list provided by IRMA, based on Matrix records.
+- Eligible plan managers and approvers can be identified under Details → Contacts.
+- Final approval can be completed through Smart Approval without logging into IRMA.
+- The entire approval process can potentially be completed within 10 minutes if all approvers are available.
+4. Matrix – Operational dependency validation
+Audit finding
+The recent audit identified incorrect classification of operational dependencies, particularly Turnover and Startup dependencies.
 
-Business problem-solving
+Teams have been incorrectly interpreting turnover dependency as handing something over to another application during normal business operations, rather than a prerequisite for application recovery.
+Correct interpretation
+Dependency	Meaning
+Turnover Dependency	An upstream application must provide a specific file or deliverable before your application recovery can proceed or complete.
+Startup Dependency	Another application or service must be available before your application can be restored or started.
+No Dependency	Your application can be restored independently, even if another application is required for subsequent business operations.
+Consuming	Upstream dependencies that could affect your application recovery.
+Producing	Downstream applications that may depend on your application for their recovery.
+Conceptual dependency flow
+Key validation question: Can DataCompass be completely restored without waiting for another application to provide a file, deliverable or startup prerequisite?
 
-Based on your career trajectory, I would favor the **software engineering role**, assuming it provides sufficient seniority and ownership.
+If yes, the corresponding operational dependency should be classified as No Dependency.
+Impact on Recovery Time Objective (RTO)
+Any genuine recovery dependency must be explicitly documented as a separate line item in the recovery plan, with the associated waiting time accounted for.
+Illustrative recovery scenario
+Upstream waiting time
 
-Your DataCompass experience with connectors, Kubernetes, SaaS integration, authentication, networking and resiliency makes you a credible SRE candidate as well. However, your strongest differentiator is your ability to conceptualize, architect and build entirely new solutions.
+5 hours
 
-You should be careful not to move into an SRE position primarily focused on production support, incident management and operational maintenance if your objective is innovation and building new products.
+Own remaining recovery activities
 
-An engineering-intensive SRE position with significant platform development responsibilities could still be attractive.
+2 hours
 
-## **7. What I believe the manager is evaluating**
+Effective recovery time7 hours
 
-Reading between the lines, I believe he has five questions to resolve.
+Target RTO4 hours
 
-| Question                                           | Likely current assessment |
-| -------------------------------------------------- | ------------------------- |
-| Can you deliver technically?                       | Already convinced         |
-| Can you learn the KYC business domain?             | Likely convinced          |
-| Are you genuinely comfortable as an IC?            | Verbally addressed        |
-| Can the position accommodate your seniority?       | Unresolved                |
-| Can the internal transfer be facilitated smoothly? | Unresolved                |
 
-Notice that the two remaining significant questions are organizational rather than technical.
+RTO exceeded by 3 hours in this illustrative sequential recovery scenario.
 
-The manager appears to be evaluating how to fit you into the organization, not simply whether you are capable of doing the job.
+5. DataCompass – Findings from Matrix review
+Item	Finding	Status
+Consuming information flows	No turnover dependencies identified during the walkthrough.	Reviewed
+Startup dependencies	Complete validation still required.	Validate
+On-premises recovery	Initial understanding is that recovery can be performed independently.	Confirm
+Entitlements dependency	Entitlements appears to have classified DataCompass as a turnover dependency.	Investigate
+Producing information flows	Dependency classifications are controlled by the consuming application owners.	Clarified
+Deployment-specific validation	Matrix records should be filtered by individual deployment rather than all deployments.	Required
+The Entitlements team's dependency classification appears potentially incorrect, as DataCompass is not believed to provide any mandatory recovery deliverable to that application. This should be confirmed with the Entitlements application owner.
+Matrix navigation
+Matrix → Select Deployment → Information Flows → Consuming → Operational Dependency → Actions → Edit
 
-That is a favorable position to be in, although Malcolm's perspective is still unknown.
+A decommissioned information flow indicates that the workflow is no longer required; it does not necessarily mean that the application itself is decommissioned.
+6. Upcoming requirements – 2027
+Requirement	Expected action
+Cyber Recovery Plan	Develop cyber recovery plans for applicable deployments.
+Recovery Plan Uplift	Update resiliency plans in accordance with upcoming process changes.
+Dependency Governance	Validate Matrix dependencies during every recertification cycle.
+Harmony Adoption	Understand and align with the new PTO/PTX process.
+RTO Alignment	Ensure genuine upstream recovery dependencies are reflected in recovery timelines.
+7. Action items
+Execution checklist
+0 of 10 completed
+[ ] 
+Validate existing recovery strategy and confirm no significant changes.
+AO / Operate Lead · Today
 
-## **8. How you should position yourself with Malcolm**
+[ ] 
+Ask Pooja to initiate IRMA recertification.
+Pooja · Today
 
-Do not simply repeat your career history. Instead, present a concise value proposition that connects your experience to their future objectives.
+[ ] 
+Complete intermediate plan approval.
+Plan Approver · Today
 
-Something along these lines:
+[ ] 
+Complete final approval through Smart Approval.
+AO · Today
 
-Throughout my career, my strongest contributions have come from entering emerging areas, independently developing the necessary expertise, and taking complex initiatives from conceptualization to production.
+[ ] 
+Validate consuming turnover and startup dependencies across applicable deployments.
+AO / SRE Team · This week
 
-I've done that in Market Risk with Athena and Python, in Intelligent Automation with the firmwide IA Hub platform, and more recently in DataCompass with data products, metadata management and Databricks.
+[ ] 
+Correct any incorrectly classified consuming dependencies in Matrix.
+Application Team · This week
 
-Although I've managed distributed engineering teams of up to 17 people, I remain a hands-on engineer. My motivation is not necessarily people management, but meaningful technical ownership and the opportunity to deliver solutions with significant business impact.
+[ ] 
+Contact Entitlements team regarding potentially incorrect downstream dependency.
+AO · This week
 
-What interests me about KYC and AML is the combination of data engineering, AI-driven automation, regulatory complexity and the opportunity to build capabilities in a growing organization.
+[ ] 
+Verify IRMA counter resets to 365 days.
+AO · Post-approval
 
-I believe I can contribute both through direct engineering delivery and through broader technical leadership, architecture and engineering capability development.
+[ ] 
+Verify associated compliance breaks and findings are cleared.
+AO · Before year-end
 
-This positions you as someone capable of creating senior-level impact without requiring a management hierarchy.
+[ ] 
+Prepare for cyber recovery planning and Harmony adoption.
+Application Team · 2027
 
-## **9. Questions to ask in your next conversation**
+ Copy action items
+8. Final outcome
+- Clear understanding of the revised IRMA recertification workflow.
+- Agreed approval sequence: Pooja → Plan Approver → Application Owner.
+- No significant recovery strategy changes identified.
+- Clear understanding of Matrix consuming versus producing dependencies and their impact on RTO.
+- Commitment to coordinate and complete recertification today.
+Immediate priority: Complete the approvals this week to allow sufficient time for compliance reporting clearance before December 31, 2026.
 
-| Area               | Question                                                                                                            |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| Seniority          | How flexible is the current L4 designation, given the team's objective of seniorizing its engineering capabilities? |
-| Ownership          | Would I have end-to-end ownership of a particular capability or engineering initiative?                             |
-| Role expectations  | What would distinguish a successful senior individual contributor from other engineers on this team?                |
-| Engineering        | How much of the role involves new development versus operational support?                                           |
-| AI strategy        | What specific AI-enabled capabilities are being envisioned for client screening?                                    |
-| Architecture       | How much influence would I have over architecture and technology decisions?                                         |
-| Organization       | How will ownership be divided between Houston, Glasgow and Jersey City?                                             |
-| Career progression | What does the senior technical career path look like within this organization?                                      |
-| Success criteria   | What would you expect me to accomplish within the first six to twelve months?                                       |
-
-The answers to these questions will help you determine whether this is genuinely a career advancement opportunity or simply a move into a more interesting business domain.
-
-## **10. What you should do between now and Monday**
-
-### **Preparation checklist**
-
-0/8 completed
-
-Send a brief thank-you message to the manager.
-
-Wait for the manager's discussion with Malcolm on Friday.
-
-Review the requisition when received.
-
-Prepare a concise, achievement-oriented internal résumé.
-
-Quantify the business impact of your major accomplishments.
-
-Research KYC, AML, client screening, entity resolution and 6AMLD.
-
-Prepare your senior individual contributor value proposition.
-
-Reconnect with the manager on Monday, December 7.
-
-I would not approach Tanmay or your existing management yet. The manager explicitly suggested waiting until he has spoken with Malcolm. Follow that advice while remaining mindful of any formal internal mobility requirements.
-
-### **Suggested follow-up message**
-
-Thanks for taking the time to connect today. I enjoyed our discussion and am particularly interested in the KYC/AML growth strategy, AI-driven client screening and Databricks initiatives.
-
-The opportunity to contribute as a hands-on technical leader with meaningful engineering ownership is very appealing to me.
-
-I appreciate you discussing my candidacy with Malcolm. Looking forward to reconnecting on Monday.
-
-## **11. My overall career recommendation**
-
-I would actively pursue this opportunity.
-
-The combination of KYC, AML, AI, data engineering and regulatory technology could give you an opportunity to build another significant enterprise capability, similar to what you accomplished with IA Hub.
-
-What particularly appeals to me about this opportunity for you is the potential transition from managing and integrating technology platforms to directly engineering solutions for core business problems.
-
-However, I would make the decision based on four conditions:
-
-- **Seniority:** The position should appropriately recognize your experience and track record.
-- **Ownership:** You should have meaningful responsibility for an engineering capability.
-- **Innovation:** The role should involve building new solutions rather than predominantly maintaining existing ones.
-- **Growth:** There should be a credible path toward broader technical leadership.
-
-Do not pursue the opportunity solely because the current environment is frustrating. Pursue it because the new environment offers a better trajectory for the next five years of your career.
-
-**My conclusion:** You have successfully sold your capabilities to the manager. Your next objective is not to prove that you can code or learn a new technology. It is to establish that your experience warrants a senior engineering mandate and that you can deliver substantially more value than the baseline requirements of the open requisition.
-
-The transcript contains some transcription errors, and the formal job descriptions have not yet been shared. Consequently, my assessment of the manager's intentions, the role alignment and the potential seniority upgrade remains an interpretation rather than a confirmed hiring decision.
-
-Remind me to reconnect with the manager on Monday, December 7
+Items requiring confirmation: The existence of an active compliance break was not conclusively established during the call. The exact 2027 cyber plan deadline and applicable deployment classifications also require confirmation due to unclear portions of the transcript. The action-item owners and target dates above reflect the agreed approach and suggested execution schedule, not confirmed completion.
