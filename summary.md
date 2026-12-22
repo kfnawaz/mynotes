@@ -9,6 +9,8 @@ Nawaz demonstrated strong ownership of application controls, secure engineering 
 
 Improve visibility of engineering and exploratory work: Nawaz contributes across a broad range of planned deliverables, operational activities and exploratory initiatives. Going forward, he should consistently capture these activities in the appropriate Jira backlog at initiation, including technical investigations and prototypes, to improve transparency, capacity planning, prioritization and recognition of his overall contributions.
 
+Strengthen stakeholder engagement and feedback collection: Nawaz collaborated with multiple engineering, security and business teams throughout the year. While formal colleague feedback was not captured during this review cycle, there is an opportunity to establish a more structured approach to stakeholder engagement and feedback collection. Going forward, he should maintain regular interactions with key tower, SRE, product and business partners, proactively seek feedback throughout the year and ensure that stakeholder perspectives are captured during mid-year and year-end reviews.
+
 
 Accomplishements:
 In-house metadata ingestion and vendor optimization: Nawaz proactively identified opportunities to address operational challenges and reduce dependency on vendor-provided metadata ingestion capabilities. He developed an in-house crawler prototype and demonstrated the feasibility of an alternative engineering approach. This work provided a technical foundation for evaluating internal capabilities, potential vendor cost optimization and the organization's broader metadata ingestion strategy.
