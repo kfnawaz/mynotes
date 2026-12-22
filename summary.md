@@ -1,347 +1,201 @@
-Rewrite with a proper script. 
-
-
-00:00
-Yeah, so collectively, I see four actionable things to respect for one, right?
-
-  Speaker 1 00:07
-Your intention here is to make sure that tanmai has something that you can provide to change Behavior, right? Um, you very strong. It's not the way to frame it. Yeah, right? You're not saying that, like, you know, you were just like me, better, right? So the problems that you're just like, saying, is?
-
-00:33
-An extremely prescriptive organization. If suppression of any ideas and thoughts or other suggestions? Has been costed. If I make a suggestion has been treated as hostile hostile, okay, right? Because, like, when I make a suggestion to say, hey, you should just do this Improvement. I wanted to start working on it, not unless I tell you,
-
-  Speaker 2 00:59
-Yeah,
-
-  Speaker 1 00:59
-Right, right, and extreme aversion to any ideation or anything that is coming from the team and the first is the attitude. The second is the approach the approach is to. Berate. Everybody in front of everybody, whether it's a junior or senior, have zero zero respect to it, right? When I just like, say, this?
-
-01:26
-You know, you know, I mean, an extremely threatening fashion, you know, what I can do for you? You better shut up right was an literal statement that I've been told you right. If
-
-  Speaker 2 01:37
-You want
-
-  Speaker 1 01:37
-To just like express your opinion, just like better way of doing things. You're right, you're being just like completion, any extreme Affinity to what happens Pokemon. Run by me. Otherwise, do not just like person. Right. So first is. Um. Uh. Extreme control, right? In terms of like, how to ideate, and Etc, I will tell you what to do.
-
-02:04
-Your ideas can just like, would help. Second is the communication of the sentiment is in front of everybody. In such a reprimanding fashion that you would think 10 times before opening your mouth next time he wants to make sure that he said that when I attempted to do this, he said, like, I don't think we should go there because I know what I can.
-
-02:25
-You know what I can do for him? Yeah, right. So it was like threatening with constant reprimand and repercussions. If I open my mouth, right, that's number two. The three is. There is the only feedback that ever gave us, what not to do, but not what to do if I suggest.
-
-02:41
-This is what we need to do. Hey, the crawler is a good idea for us to do itself. Like, that's not your business. Focus on business believable, and I said fine, give me something. Absolutely crickets, right? So you don't just like, tell me what to do. You always tell me what not to do, right?
-
-02:57
-That is not actionable. Right, it is. It is absolutely. It kills productivity. It kills creativity, right? It creates any commodity in how to just work as a thing, right? Then you can just like put this into it, and then you, you close all channels, including one-on-one channels. Are you desperately need to just play communicator or just like a stack of months that I couldn't just be getting there, right?
-
-03:21
-And then, I just like. Put something in the common chat, he says, like, nope, this is not done unless I can. I review that, right? If you bring this into four things, right? This is all manager Effectiveness, right? These are all very tangible things within the management. Focus on these four points, right?
-
-03:39
-Frame this into this way, right? And ultimately, you know, there's a, you know, significant lack of morale between the team is extremely low because, like, nobody knows, everybody knows they have zero y7. Yeah, it's. There's no ambiguity. There's no doubt, okay, make sure that, like yourself. Whether you are five or two or a 603 as zero bearing in terms of volume, everybody's treated like kindergartens and I just like state something.
-
-04:11
-A master shout out when I just like find my courage to say something and I'm threatened, you know what I can do? I don't think you should go there.
-
-  Speaker 3 04:19
-Right.
-
-  Speaker 1 04:20
-Let's bring this into this. This is all I'm just like reading here.
-
-  Speaker 2 04:23
-Yeah, these are all
-
-  Speaker 1 04:24
-Supporting evidence, not. This is not anything any. I don't think you would even miss a word because the way you're doing it. First, person narrative of like this happened that happened. This happened. That happened first attempt. Even that is the story to tell to HR. When there is nature open HR case, and they've investigated.
-
-04:39
-This is exactly how detailed, and this is, like, the bottom most level. It has, yeah, levels, right? Yeah, what are you asking then? What are you asking is right? Flip this around the subtitles. Never go to a senior director with a problem without a prescription. Now, flip there a song descriptions right.
-
-05:00
-Here is all I'm asking for, right? So? As a manager. I love feedback, but especially if the feedback is just like being reprimanded or being. Talk, don't do. Do this in a one-on-one. Which also lacks because I have zero 101s. Right? So I don't. I'm not Iverse to negative feedback from me.
-
-05:25
-I want the feedback negative feedback to deliver an appropriate fashion. And the second thing is like, is the feedback truly negative when a mask is just like only shut up and just like two, but not told me, what to do, right? I'm stuck in a hard place, because, like now, anything that I just like, suggest right, right?
-
-05:43
-So, he's given me an idea to just like, only focus on working with the vendor. Yeah, that is not. The most important thing to do. Yeah, I take that very seriously, but I cannot just like fill my time, just like when you're working with vendors. He doesn't set clear objectives, and I'm telling him I don't appear objectives.
-
-06:03
-But I know there's a clear problem. I'm taking all the initiatives to address it. And he goes to just like, say, no, I don't want you to do it. Right and then? Yeah, so the point is frequent in this, right? Yeah, versus four things, and then four teams of problems flip each one of these things.
-
-06:24
-Instead, one-on-one. And you know if provite Clarity? Right, and the lack of clear objectives. Then at least listen to us. And.
-
-06:42
-I have no Affinity with specific type of. I can do a program manager. I can do a developer. I can do a cluster, just a matter. I'm not saying that this is what I do. I'm open. I mean, somebody asks as wide open. And for any possible roles. This is especially frustrating because, like, I'm shot down in every Avenue.
-
-07:05
-Right now, you can just like, say, I mean, on a site side note. Very first interaction. Set the tone wrong. Set the set the tone in the wrong direction and we'll see the team as the transition from Derek's organization to kailashes. It's just like, start saying that you guys are idiots into a face.
-
-07:24
-Right, and you can say, idiots. This is the wrong thing to do. You shouldn't be. You shouldn't be in my team. Right, he made it very, very clear, right. In the beginning, that he did not agree with anything that was done in the Rick's organization and I tried to explain to him not everything is done by me or anything but like, I'm just like, I know, I was trying to just give him some context.
-
-07:44
-He would not have anything. All he has to do is like, just make sure that, like, we know. Whatever that was done is idiotic. Right, and we are responsible for it, regardless of what that is issue. What level the decision was made? Yeah, right? So? Four things. What you are asking for, what you want, and ready to make it.
-
-08:12
-In that about, like, you know, what it is? It's not something that, like, I'm asking specifically for me, but like something to consider especially into organizational changes? Now, how do we just pick up coach right? This was the most hostile transition of any organization change that I've been doing.
-
-08:29
-Yeah, because first and foremost right in the beginning, he said. Like, you guess an idiots outside itself. Yes, right, right? I think if you just like Frank this into four problems, four recommended actions. And then, just like while, add an add-on to say this is not specifically for me.
-
-08:45
-But like, based upon my experience of, like, transitioning this role. I can feel that if we move any of the further teams in our space. It will be very helpful if you can help set the context before. We need the teammates with kailash because, as a failure. I am actually afraid that in saying anything of this sort, I would be incriminating him as well.
-
-09:14
-Yeah, but the only right thing to do is to do. Yeah, right before I wanted to do it before. Uh, before my own writing discussion runway.
+Summarize
 
   Speaker 1 00:00
-Not to get a specific. I'm writing this not to get a specific action on my paper, creating this purely on teams we have based upon my experience because I'm not alone, right? I'm writing this genuinely to providing some excites to provide us feedback with eyelash. I'm not looking for anything else.
+I got installed and architected. Okay, the redeploy button and the Str orchestrator only redeploys the apps underneath the app orchestrator.
 
-00:21
-Yeah, else is the best word. Leave it at that, right? And. Your conversation today. I had. Mocked and back? Otherwise. Whatever you did, whatever you think under away from the main. And definitely.
+  Speaker 2 00:14
+Correct, correct,
 
-  Speaker 2 00:47
-And every time I breached that layer, there was an immediate trespass.
+  Speaker 1 00:14
+And also that redeploy button is designed like this. For example, let's say this databricks had a new version. Currently, you are on latest, right? Let's say there was a 0.2.4. So it that redeploy button will try to deploy 0.20.4. If you have not like mirrored it in your registry, it will.
 
-  Speaker 1 00:52
-But that's because we also had a direct skip leveling interaction that place. I was, like, initialize your number.
+00:39
+It will basically fail to redeploy, so it's like, redeploy latest version latest is kind of hidden in the UI. Yeah.
 
-01:01
-And that it didn't happen. This would have been, I would have been a dead man a long time back. Yeah, so. Um, I think you need to find your voice.
+  Speaker 3 00:49
+Now, latest latest where, right? Latest it in Docker on your Docker or latest in my mirrored repo? Yeah, oscillators. As in, uh, in our?
 
+  Speaker 1 01:09
+Yeah, so let's say I released this databricks new version in Atlanta HQ, uh, Docker 0.18.4, and then you click on the redeploy button. It will try to. Start the new container with that image, but it will. Obviously, it won't. It will try to pull it from your registry file, and your registry will not have it correct.
 
-=============================
+01:39
+So it will fail at that point. The?
 
+01:46
+Existing container will go down or on that. I'll have to check. Black. Most probably it should not go down. If the next version is like failing for some reason for, let's say the image is not in your register, you can you think?
 
-# **Management Effectiveness – Feedback and Recommended Actions**
+02:05
+Uh, yeah, that's the expectation. Okay, yeah. All right. And, uh, oh, go ahead. So, yeah, that's the expectation for caps. Um, life cycle to update, or that for orchestrator itself. Uh, you have procured 1.2.1, right? I did, yes. For your chaos. So? This morning, we. It is more about 1 hour ago.
 
-I have rewritten the discussion as a professional, first-person script that can be presented to Tanmai. The focus is on four actionable management concerns, their organizational impact, and recommended behavioral changes, rather than a chronological account of individual incidents.
+02:45
+About 1 hour? Yes.
 
-## Opening – Intent and Purpose
+  Speaker 3 02:48
+Okay, so the expectation there is once you procure?
 
-Tanmai, I want to share some constructive feedback based on my experience working within Kailash's organization.
+  Speaker 1 02:53
+Uh, you don't have to do anything. We have a 1 hour loop. Okay, and that one hour Loop basically. Um, some maps of workflow on your SDR worker. To just check if you have procured 1.2.1 or not. If yes, it will deploy that.
 
-My intention is not to seek any specific action on my behalf or to influence any decisions concerning my role. I am sharing this genuinely because I believe there are opportunities to improve management effectiveness, team engagement, and overall organizational productivity.
+  Speaker 3 03:17
+Is it 1.2.8? Check for 1.2.1 or it will check for a version higher than the current running version.
 
-I have deliberately consolidated my observations into four areas, along with recommendations that I believe would help address them.
+  Speaker 1 03:25
+So, so it will. Yeah, that's the problem here. I guess what's? What, what's happening now is you have procured 1.2.1 to, but our Loop that I am talking about. It always checks for the latest version available, so I just placed 1.2.2. Some minutes I will write. Yeah, so now
 
-## 1. Management Approach – Excessive Control and Suppression of Ideas
+  Speaker 3 03:43
+It's
 
-**Observation**
+  Speaker 1 03:44
+Looking for 1.2.2 in your resistor. And skipping, skipping the 1.2.1. Yeah, I see, so that's what's probably happening. I'll just cross check once also. So what, what I, what we can do here is, I can pin it for your talent. I can pin it back to 1.2.1 and then wait for a one hour Loop.
 
-The management environment has become extremely prescriptive, with very limited room for independent thinking, ideation, or initiative.
+04:12
+Then, it should automatically deploy 1.2.1. Not sure, I don't have to do a
 
-Suggestions for improvement are frequently perceived as challenges to authority rather than constructive contributions. There is an expectation that individuals should act only when explicitly instructed, even when they identify legitimate opportunities to address existing organizational problems.
+  Speaker 3 04:19
+Deployment
 
-This discourages individuals from applying their experience, exercising professional judgment, and taking ownership beyond their immediate responsibilities.
+  Speaker 1 04:20
+Read.
 
-**Organizational impact**
+  Speaker 3 04:21
+Yeah, I don't have to reply from my pipeline. Do I?
 
-- Suppression of creativity and innovation.
-- Reduced individual ownership and accountability.
-- Excessive dependency on management direction.
-- Reluctance to identify problems or propose solutions.
-- Underutilization of the team's experience and capabilities.
+  Speaker 1 04:26
+No, no, that's the expectation. But if something fails in the update workflow, I'll let you know. And then. Then basically again it. Then I'll let you know. Basically, you'll have to just manually. Uh, change the docker compose file.
 
-**Recommended action**
+  Speaker 3 04:47
+Ah, that's what I was going to say. Do I need to change the docker compose file and then do a redeployment? So, every time we learn, then that is not good, right? Yeah. So, ideally, you should not do you do that.
 
-Create an environment where team members are encouraged to identify problems, propose solutions, and challenge existing approaches constructively.
+  Speaker 1 05:06
+Uh, the ideal scenario will be like this. You procure the image. And automatically. The orchestrator will take care of the next steps in the 1 hour loop in the 1 hour loop. Yeah, so from from the time you procure in your registry. It should take about one hour, but now the problem here is little special, so I so you have procured 1.2.1, but we have already.
 
-Management should establish clear boundaries and strategic objectives while allowing individuals sufficient autonomy to determine how best to achieve them.
+05:35
+Bond. One more version now.
 
-Disagreement with an idea should not be interpreted as disagreement with authority.
+05:49
+You probably have to give an option to stay on your procured version, not, not always look at our catalog latest version.
 
-## 2. Communication Style – Public Reprimands and Intimidation
+  Speaker 3 06:00
+I think you should do three things you should check on the three things right, your current, the current version that is running. Versus the. Is there any further version available in the mirrored repo? Versus what is the docker your doctor has, like? There are three separate numbers now, right?
 
-**Observation**
+06:23
+So whichever is reachable? Should. Deployed, I would say.
 
-There have been repeated instances where feedback, disagreement, and reprimands have been communicated publicly in a manner that I have experienced as disrespectful and, at times, intimidating.
+  Speaker 1 06:30
+Yeah, so the second part that you said, like your registry, we are not scanning today. So we are only looking at two versions. The current deployed version, even the latest version. If your registry has the latest version well, input Workforce should automatically update and stuff. If it doesn't have, then it's just basically failing in silent.
 
-This approach appears to be applied irrespective of an individual's seniority, experience, or professional responsibilities.
+06:56
+Okay, so question here, when you say
 
-On certain occasions, attempts to express an alternative opinion have been met with statements such as, “You know what I can do,” and warnings against pursuing the discussion further.
+  Speaker 3 06:59
+There is a one hour Loop that checks for the latest version and tries to redeploy itself, right? Yeah, where is that look running? Is it in the jpmc? Vsi.
 
-Such interactions create apprehension about speaking openly, particularly when individuals perceive potential repercussions for expressing a different viewpoint.
+  Speaker 1 07:13
+And that's why we cannot read your jfrog registry so we can only read our. Registry. Yeah, so we so what the logic is that? Basically, so your worker reports us. It reports that I am running 1.1.9. So, we have this information too. So, what that Manor Loop does, all it does is, it reads your current version, and it sees if Atlant has a newer version envelope.
 
-I am not averse to negative feedback. In fact, I welcome constructive feedback because it helps me improve. However, the manner and environment in which that feedback is delivered are equally important.
+07:46
+If it has, then we submit our workflow to your work. They attempt to install this 1.2.2. If customer has it in their registry, if they don't then. It basically just freezes the
 
-**Organizational impact**
+  Speaker 3 08:03
+At that time. Would you not be able to take a attempt to reinstall this version if the customer has it in the in their registry or attempt to reinstall and whatever newer version is there in the registry.
 
-- Reduced psychological safety.
-- Fear of expressing independent opinions.
-- Deterioration of professional confidence.
-- Reluctance to raise risks or challenge decisions.
-- Erosion of mutual respect and trust.
-- Declining team morale.
+  Speaker 1 08:21
+True, true, so that we? Yeah, we will have to look at that. That, but that is. Yeah, that is, that will be some code change. Um.
 
-**Recommended action**
+08:37
+Yeah. Okay, Point taken, so I'll I'll discuss this with the internals. But yeah, I got the point. Okay, for now, uh, I'll I'll just pin it back to 1.2.1, yes. And, and we'll see, like, if if it so ideally in ideal scenarios, I pin it to 1.2.1, and then about one hour, it should automatically deploy it.
 
-Deliver corrective or negative individual feedback privately through one-on-one conversations, rather than publicly in front of colleagues.
+  Speaker 3 09:04
+And what is this one 22 days behind him? If this was published only one day, every day, that's how this is like 22 days behind from. Yeah, from this. Okay. Yeah, from.
 
-Encourage respectful professional disagreement and ensure that individuals can express concerns without fear of intimidation or retaliation.
+  Speaker 1 09:18
+Okay, so I was saying like, ideally, I'll just pin it. And in one in about one hour, you should see the deployed version change to 1.2.1. Nice. If it doesn't happen, I'll probably write your email or something for root cost. And can I include you in this email chain that we have?
 
-Management authority should be exercised through clarity, guidance, accountability, and mutual respect.
+  Speaker 3 09:42
+What is your email? What have I included here? No, you're not, oh.
 
-## 3. Lack of Clear Objectives and Actionable Guidance
+  Speaker 1 09:50
+Yes, please, another twin.com.
 
-**Observation**
+  Speaker 3 09:53
+Okay, I will include, you guys.
 
-A significant proportion of the feedback I have received has focused on what I should not do, rather than providing clarity on what I should do.
+  Speaker 1 09:57
+So, we'll do that if the self update workflow fails for any reason. I'll let you know and then. If that happens, I'll also include manual steps, so manual step is just basically. You change the image manually in the docker Compass.
 
-For example, when I identified an opportunity to develop an internal crawler capability to address an existing organizational problem, I was directed not to pursue it and instead to focus on vendor-related responsibilities.
+  Speaker 3 10:13
+Yeah, and the docker compose and send it as a deployment. That's what my co-pilot was also saying. Yeah, I would need to update the bump of the version in our in my environment files. Yeah, and uh.
 
-I respect the importance of those responsibilities and take them seriously. However, when I sought additional clarity on objectives, priorities, and expected deliverables, I did not receive sufficient actionable direction.
+  Speaker 1 10:27
+Yeah, yeah, that's a manual way. Will will not, will try not to do that. Yeah. Uh, but I'll I'll let you. It should hopefully work like it should be automatic, but I will let you know, okay.
 
-This creates a difficult situation where independent initiatives are discouraged, while alternative objectives are not clearly established.
+  Speaker 3 10:44
+Okay, sir, that's good. This was the questions that I didn't answer and are going forward. I'll include you also on the signal. Althoughs are probably out of office, but you and I are here, and I need. I am working through the rest of the year. Uh, and we will be regression test in this anyway, so please be available for on your email.
 
-I am not attached to any particular role or type of responsibility. I am equally open to contributing as a developer, program manager, technical lead, or in another capacity where my experience can benefit the organization.
+11:06
+Yeah, yep. Yep, yep. Yep, I'm also available. Avinash will also be back by next week. Sure, it should be good.
 
-What is frustrating is not the nature of the work assigned to me, but the lack of clarity and the repeated rejection of opportunities to contribute meaningfully.
+  Speaker 1 11:16
+Any other open like, so this is about setup, and so any, any problem you are facing in workflow execution? No, I don't think so, uh, I just want to measure. There are times.
 
-**Organizational impact**
+  Speaker 3 11:30
+You thought it is nothing for? Ah, that's the only thing that I can think of. Yeah, I want to have some Benchmark it a little bit, right? Okay, how fast is it running nowadays so that in the future, if it goes slow, we can check on the median times and so forth.
 
-- Lack of clarity regarding individual responsibilities.
-- Reduced productivity and ineffective utilization of resources.
-- Difficulty establishing measurable outcomes.
-- Reduced motivation to take initiative.
-- Missed opportunities to solve organizational problems.
-- Ambiguity regarding performance expectations.
+  Speaker 1 11:45
+And, um, yeah, and then I
 
-**Recommended action**
+  Speaker 3 11:48
+Had these three questions that I was writing in this email. So, is it? Yeah, this is what you're going to answer. Uh, the mark of this is requesting.
 
-Establish clear, measurable, and actionable objectives for each individual.
+  Speaker 1 12:14
+Ah, okay.
 
-When an initiative is rejected or deprioritized, communicate the rationale and provide alternative priorities or direction.
+12:19
+Okay, so, but okay, my question. My counter questionnaire is what's going wrong here. Like, let's say, okay, Marketplace requesting a newer version.
 
-Feedback should not be limited to identifying what an individual should stop doing. It should also explain what the individual should start doing, what success looks like, and how progress will be evaluated.
+12:35
+Parts going down due to that area. Containers basically erroring out of the not, not anymore. There was a point at one point, but not any of this.
 
-Where objectives have not yet been fully defined, management should remain receptive to suggestions from the team.
+  Speaker 3 12:44
+Actually, it should not be a question anymore, right? So, yeah, there might be new versions. Facebook. If I have not procured it keeps.
 
-## 4. Lack of Accessible Communication and Regular One-on-One Engagement
+  Speaker 1 12:54
+Yeah, requesting that's, uh, that's the intended Behavior also, and also, we. So, this is how basically we will keep on releasing. Let's say data breaks. We release version 21. But the idea is you, you move it on your own pace, so? Let's say you. One month later, you mirror it, and then it should update.
 
-**Observation**
+13:19
+Until then, Marketplace will keep on requesting and you will see maybe some failure loss. Like, we tried to install, but no email or something like that, but that that should be harmless if it's if it's like your entire container is going down. Because of this, then let me know.
 
-There has been a significant lack of consistent and accessible communication channels between management and individual team members.
+13:37
+Yeah, that's a separate problem. Sure. I, I think I understand that. So, uh, that is not this question anymore.
 
-In my experience, regular one-on-one meetings have been largely absent. There have been extended periods during which I have struggled to secure dedicated time to discuss priorities, concerns, expectations, or professional development.
+13:56
+Actually start back.
 
-At the same time, attempts to communicate through broader team channels have also been restricted, with an expectation that certain communications or activities must first receive management approval.
+14:03
+So, I think what you mean is, like, will the current running container will go down if the pool sails yeah? Hey, um, ideally, it should not go down, and I am pretty sure we have checks that it doesn't kill the container before
 
-This creates an environment where individuals have limited opportunities to communicate privately, while open communication is also constrained.
+  Speaker 3 14:22
+We
 
-**Organizational impact**
+  Speaker 1 14:23
+Pull the new image. Uh, but let's let this question be here. I'll just cross conformance and reply on this inbox. Uh, yeah, I mean,
 
-- Accumulation of unresolved concerns.
-- Lack of alignment between management and team members.
-- Delayed identification of risks and opportunities.
-- Limited opportunities for professional development.
-- Communication bottlenecks.
-- Deterioration of trust between management and employees.
+  Speaker 3 14:35
+This is not necessarily. Yeah, the reason, I mean, obviously, you're updating something, but the question is, okay, I mean, you took in. I need to further enhance this question to say case 1.2.2 has come along. And yeah, so, yeah, I mean, as I said.
 
-**Recommended action**
+  Speaker 1 14:53
+Um, the versions will. New versions will keep on happening. It's like up to you when you want to move, right? Um. So, but we'll explicitly tell you also, if let's say, there is some critical vulnerability or something we identify. Um, then you may get Communications from us then. Then, you need to update, but otherwise, you can move it on your own place.
 
-Establish regular and meaningful one-on-one meetings with team members.
+15:17
+Sure, all right, let's go.
 
-These conversations should provide a safe and constructive environment to discuss:
+15:24
+Thank you. Okay,
 
-- Objectives and priorities.
-- Performance and constructive feedback.
-- Challenges and blockers.
-- Professional development.
-- Opportunities for improvement.
-- Concerns that individuals may not feel comfortable raising publicly.
+  Speaker 3 15:26
+Look out for this email. I'm gonna make some more changes to this email based on our discussion right time and
 
-Maintain open and accessible communication channels so that individuals can seek guidance, raise concerns, and contribute without unnecessary barriers.
+  Speaker 1 15:33
+Send it. Write it. Okay, yeah, no ways. Take care, bye. Okay, thank you. Bye, guys. Okay, bye.
 
-## Additional Observation – Management of Organizational Transitions
-
-Separately, I would like to share an observation regarding organizational transitions that may be useful for future restructuring efforts.
-
-The transition from Derek's organization into Kailash's organization was, in my professional experience, the most hostile organizational transition I have encountered.
-
-The tone was established during the initial interactions, where previous organizational decisions and approaches were characterized in derogatory terms, including references to team members as “idiots.”
-
-There appeared to be limited willingness to understand the historical context, organizational constraints, or the circumstances under which previous decisions had been made.
-
-Individuals were made to feel responsible for historical decisions, irrespective of their involvement or the organizational level at which those decisions were taken.
-
-I fully recognize that incoming leadership may have a different vision, strategy, or approach. I also recognize that previous decisions may need to be challenged or reversed.
-
-However, challenging historical decisions does not require undermining the individuals who worked within those organizational structures.
-
-For future organizational transitions, I would recommend that senior leadership help establish the context and expectations before teams are introduced to their new management.
-
-The transition should begin with an understanding of existing capabilities, historical decisions, and individual contributions, followed by a clear articulation of the new strategic direction.
-
-This would help build trust, preserve institutional knowledge, and create a more productive foundation for organizational change.
-
-## Overall Impact on Team Morale
-
-The cumulative effect of these management practices, in my observation, has been a significant deterioration in team morale.
-
-Individuals appear increasingly reluctant to exercise independent judgment, propose ideas, or engage in constructive disagreement.
-
-When people believe their opinions carry little weight, regardless of their experience or seniority, they gradually stop contributing beyond what is explicitly requested of them.
-
-This is not simply an employee satisfaction concern. It is an organizational effectiveness concern that directly affects innovation, productivity, risk identification, talent retention, and the ability to deliver meaningful business outcomes.
-
-## Closing – What I Am Asking For
-
-My request is fundamentally straightforward:
-
-1. Encourage independent thinking and constructive ideation.
-2. Deliver feedback respectfully and through appropriate channels.
-3. Provide clear objectives, actionable guidance, and measurable expectations.
-4. Establish regular one-on-one engagement and accessible communication channels.
-
-These are not requests for special consideration or preferential treatment. They are fundamental management practices that I believe would benefit the entire team.
-
-I recognize that providing this feedback may be uncomfortable, and I have given considerable thought to whether I should raise these concerns.
-
-However, I believe that withholding constructive feedback would not serve the organization well.
-
-I am sharing this independently of any discussions concerning my own role, performance, or career progression.
-
-My intention is simply to provide you with meaningful insights that may help you deliver constructive and actionable feedback to Kailash and improve the working environment for the broader team.
-
-I am not seeking any specific outcome for myself beyond having these observations appropriately considered.
-
-## **Executive summary of the four actionable concerns**
-
-| Management concern                         | Organizational impact                           | Recommended behavioral change                                 |
-| ------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------- |
-| Excessive control and suppression of ideas | Loss of innovation and ownership                | Encourage autonomy and constructive disagreement              |
-| Public reprimands and intimidation         | Fear and reduced psychological safety           | Deliver corrective feedback privately and respectfully        |
-| Lack of clear objectives and guidance      | Reduced productivity and unclear accountability | Establish measurable objectives and actionable feedback       |
-| Lack of one-on-one engagement              | Communication breakdown and erosion of trust    | Establish regular one-on-ones and open communication channels |
-
-## **How I recommend presenting this to Tanmai**
-
-There are three levels at which this feedback can be communicated.
-
-**Level 1 – Senior leadership feedback**
-
-Four management concerns, organizational impact and recommended actions.
-
-Recommended starting point
-
-**Level 2 – Supporting evidence**
-
-Specific examples, interactions, rejected initiatives and communication challenges.
-
-**Level 3 – Formal HR documentation**
-
-Chronological incidents, dates, exact statements, witnesses and documented evidence.
-
-I would recommend leading with Level 1 and keeping Levels 2 and 3 available as supporting evidence if requested.
-
-Your strongest position is to frame this as **feedback on management effectiveness rather than a personal grievance against a manager.** That does not mean minimizing the seriousness of the behavior you experienced. It means presenting it in a manner that gives senior leadership something concrete to act upon.
-
-Before submitting this, verify the exact wording of any quoted statements, as the original transcription contains several speech-recognition errors. I have also deliberately framed broader observations about team morale as your personal observations rather than claiming to speak on behalf of every team member.
-
+=========================
