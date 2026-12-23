@@ -38,3 +38,12 @@ Engineering problem is being extremely prescriptive. I think you should just the
 - As a manager: extremely poor communication style, lack of clear directions, and when asked for the directions, the only thing that he told us: "If I have to give you directions, you'll hear from me that I'm not accepting. Okay with this."
 - I think that's an engineering style problem, basically where you have zero room to provide inputs. Even when you provide inputs for product improvements, they're not accepted. That results in either duplicative work, or you have to use this on project or on your own time to try to zoom on the need for the solution, where he just doesn't accept.
 I think we should just make that. Okay, makes sense. Actually, the two themes and maybe a couple points in each theme is good enough, actually. Much, much clearer, because that way it's easy for Tanmay to digest it. 
+
+
+===============
+
+
+
+By mid-year, I should not need to remind him of open actions.
+vs.
+By mid-year, he should demonstrate consistent follow-through through regular status updates and independently managed action tracking.
